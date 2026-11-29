@@ -1,0 +1,12 @@
+This group project was made with the help of Claude AI (Anthropic) in an assistive manner in developing the layout of this website (hand-made + AI effort). All content and research is original and reflects our decision.
+
+The following will show how AI was used in the development process:
+
+HEADER:
+AI helped format the nav and header content including header size and text alignment. Text and fonts decisions were made by the team including the section names and the title.
+
+Hero Banner/Opening Messages
+AI helped format and align the text and develop the teal line before the section label. Content that follows included by team members
+
+Body Sections:
+AI helped format and align the text in each text. Contact that follows was include by team members
