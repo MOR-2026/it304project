@@ -1,0 +1,87 @@
+.main-header {
+    background:white;
+    padding: 3rem, 2rem;
+    height: 57px;
+    color: black;
+    font-size: 14px;
+    align-items: center;
+    display: flex;
+    padding-left: 2rem;
+    
+}
+
+body {
+    margin: 0;
+    background:#f8fafc;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-family: monospace;
+}
+
+nav a {
+    font-family: monospace;
+    font-size: 13px;
+    color: grey;
+    text-decoration: none;
+    padding-left: 1rem;
+}
+
+nav {
+    margin-left: auto;
+}
+
+.section-label {
+    font-family:"Space Mono", monospace;
+    color: grey;
+    letter-spacing: 1px;
+    padding-left: 30%;
+    margin-top: 3rem;
+    font-weight: 100;
+    
+}
+
+.section-label::before {
+    content: "";
+    width: 2rem;
+    height:3px;
+    background: teal;
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 2rem;
+    
+}
+.opening-message-header {
+    text-align: center;
+    font-size: 5rem;
+   
+}
+
+.opening-message-body {
+    text-align: center;
+    color: #374151;
+    font-size: 150%;
+    max-width: 50%;
+    padding-left: 25%;
+    font-weight: lighter;
+}
+
+section {
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 3rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    padding-right: 23%;
+    
+}
+
+.section-body {
+    text-align: center;
+    color: #374151;
+    font-size: 150%;
+    font-weight: lighter;
+}
