@@ -174,3 +174,36 @@ section {
   }
 }
 
+
+/* Introduction Section Callout Boxes (AI generated) */
+.intro-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 900px;
+  width: 90%;
+  margin: 40px auto 0;
+}
+
+.intro-box {
+  background: #e6f6f6;
+  border-left: 4px solid #008080;
+  border-radius: 12px;
+  padding: 24px 32px;
+  text-align: left;
+}
+
+.intro-box p {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.intro-box strong {
+  color: #111827;
+}
+
+.intro-box a {
+  color: #008080;
+}
