@@ -179,31 +179,42 @@ section {
 .intro-boxes {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  max-width: 900px;
+  gap: 24px;
+  max-width: 920px;
   width: 90%;
   margin: 40px auto 0;
 }
 
 .intro-box {
-  background: #e6f6f6;
-  border-left: 4px solid #008080;
-  border-radius: 12px;
-  padding: 24px 32px;
+  background: #e3f6f8;
+  border-left: 3px solid #0fa0b3;
+  border-radius: 14px;
+  padding: 26px 32px 30px;
   text-align: left;
 }
 
 .intro-box p {
   margin: 0;
-  font-size: 1.2rem;
-  line-height: 1.7;
-  color: #374151;
-}
-
-.intro-box strong {
+  font-family: "Manrope", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.85;
   color: #111827;
 }
 
+.intro-box strong {
+  font-weight: 700;
+  color: #111827;
+}
+
+.intro-box em {
+  font-style: italic;
+}
+
 .intro-box a {
-  color: #008080;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #6ec7d2;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
