@@ -40,7 +40,7 @@ nav {
     font-family:"Space Mono", monospace;
     color: grey;
     letter-spacing: 1px;
-    padding-left: 30%;
+    text-align: center;
     margin-top: 3rem;
     font-weight: 100;
     
@@ -79,7 +79,7 @@ section {
 .section-title {
     text-align: center;
     font-size: 175%;
-    padding-right: 23%;
+    padding-right: center;
     
 }
 
