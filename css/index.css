@@ -28,6 +28,13 @@ nav a {
     color: grey;
     text-decoration: none;
     padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+nav a:hover {
+  color: teal;
+  transition: color 0.2s ease;
+  font-weight: 700;
 }
 
 nav {
@@ -38,12 +45,13 @@ nav {
 
 .section-label {
     font-family:"Space Mono", monospace;
-    color: grey;
+    color: #4b5563;
     letter-spacing: 1px;
-    padding-left: 30%;
+    text-align: center;
     margin-top: 3rem;
-    font-weight: 100;
-    
+    font-weight: bold;
+    font-size: 0.78rem;
+    text-transform: uppercase;
 }
 
 .section-label::before {
@@ -79,14 +87,20 @@ section {
 .section-title {
     text-align: center;
     font-size: 175%;
-    padding-right: 23%;
+    color:teal
+    
     
 }
 
 .section-body {
-    text-align: center;
-    color: #374151;
-    font-size: 135%;
+    text-align: left;
+    color: black;
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+    max-width: 50%;
+    margin: 0 auto;
+
 }
 
 
@@ -217,4 +231,14 @@ section {
   text-decoration-color: #6ec7d2;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
+}
+
+.references p{
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color:black;
+  margin-bottom: 1rem;
+  text-align: left;
+  max-width: 600px;
+  padding-right: 1rem;
 }
