@@ -368,3 +368,72 @@ section {
     color: #374151;
     margin: 0;
 }
+
+
+/* Recommendations Section */
+.rec-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 900px;
+    width: 90%;
+    margin: 2.5rem auto 0;
+    text-align: left;
+}
+
+.rec-card {
+    background: #ffffff;
+    border: 1px solid #e2e5e9;
+    border-top: 3px solid teal;
+    border-radius: 6px;
+    padding: 28px;
+}
+
+.rec-lens-label {
+    display: block;
+    font-family: "Space Mono", monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: teal;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+}
+
+.rec-card-title {
+    font-family: "Manrope", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 1.25rem 0;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e2e5e9;
+}
+
+.rec-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.rec-list li {
+    font-family: "Manrope", sans-serif;
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: #374151;
+    border-left: 3px solid #cbd5e1;
+    padding-left: 0.9rem;
+}
+
+.rec-list strong {
+    color: #111827;
+}
+
+@media (max-width: 700px) {
+    .rec-grid {
+        grid-template-columns: 1fr;
+    }
+}
