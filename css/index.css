@@ -87,7 +87,7 @@ section {
 .section-title {
     text-align: center;
     font-size: 175%;
-    color:teal
+    color:teal;
     
     
 }
@@ -241,4 +241,98 @@ section {
   text-align: left;
   max-width: 600px;
   padding-right: 1rem;
+}
+
+/* Case Study Card (AI generated) */
+
+.case-card {
+  background: #ffffff;
+  border: 1px solid #e2e5e9;
+  border-top: 3px solid #008080;
+  border-radius: 6px;
+  padding: 24px 28px;
+  margin: 0 auto;
+  min-height: 200px;
+  text-align: left;
+  line-height: 1.5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+  max-width: 800px;
+}
+
+.case-part {
+  min-height: 3rem;
+  padding: 1rem 0;
+  border-top: 1px solid #e2e5e9;
+}
+
+.case-part:first-child {
+  border-top: none;
+}
+
+.case-label {
+  font-family: "Space Mono", monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #008080;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.case-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.case-location {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.case-section{
+  font-size:1.1rem;
+  color:#4b5563;
+  font-weight: 600;
+  font-family: "Space Mono", monospace;
+  margin:auto;
+}
+
+.case-text {
+  font-size: 1rem;
+  color:black;
+
+}
+
+/* Clearview AI Image Alignment (AI generated) */
+.media-row {
+  display: flex;
+  align-items: center;   /* use flex-start to line the text up with the top of the image */
+  gap: 24px;
+  flex-direction: row-reverse;
+}
+
+.media-img {
+  width: 40%;            /* raise to 50% for a bigger image */
+  height: auto;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.media-row .case-text {
+  flex: 1;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .media-row {
+    flex-direction: column;
+  }
+
+  .media-img {
+    width: 100%;
+  }
 }
