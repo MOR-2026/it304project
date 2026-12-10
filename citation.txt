@@ -9,4 +9,24 @@ Hero Banner/Opening Messages
 AI helped format and align the text and develop the teal line before the section label. Content that follows included by team members
 
 Body Sections:
-AI helped format and align the text in each text. Contact that follows was include by team members
+AI helped format and align the text in each text. Content that follows was include by team members
+
+Introduction of the technology section:
+- Used to make the blue boxes, content is original
+
+Application of technology section:
+- used to make use boxes and case study boxes
+
+Ethical Implications section:
+- Teal lines on the side
+
+Recommendations for the technology section:
+- Lenses Recommendations boxes
+
+AI usage section:
+- Ai usage boxes
+
+IMAGES:
+- helped format the images in the case study boxes
+- helped format the image in the hero section (center and zoom out)
+
