@@ -79,6 +79,15 @@ nav {
     font-weight: lighter;
 }
 
+/* To center and zoom out the image (AI generated) */
+.hero-image {
+  display: block;      /* required for auto margins to work */
+  margin: 3rem auto 0; /* "auto" left and right centers it */
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+}
+
 section {
   border-bottom: 1px solid #d1d5db;
   padding-bottom: 3rem;
@@ -104,6 +113,11 @@ section {
 
 }
 
+.image-citation {
+  font-size: 0.78rem;
+  text-align: center;
+
+}
 
 /* Application Section Design Content (AI generated) */
 .usage-grid {
