@@ -17,14 +17,18 @@ Introduction of the technology section:
 Application of technology section:
 - used to make use boxes and case study boxes
 
+Critical Discussion Section:
+- used to make benefits and drawbacks boxes
+- used to make accuracy factors boxes
+
 Ethical Implications section:
 - Teal lines on the side
 
 Recommendations for the technology section:
-- Lenses Recommendations boxes
+- used to make Lenses Recommendations boxes
 
 AI usage section:
-- Ai usage boxes
+- AI usage boxes
 
 IMAGES:
 - helped format the images in the case study boxes
