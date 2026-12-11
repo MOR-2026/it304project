@@ -535,6 +535,14 @@ section {
   border-radius: 10px;
 }
 
+/* Small credit line under a Critical Discussions image */
+.image-credit {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0.5rem auto 0;
+}
+
 @media (max-width: 700px) {
   .discussion-img {
     width: 90%;
