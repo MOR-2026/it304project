@@ -525,3 +525,26 @@ section {
         grid-template-columns: 1fr;
     }
 }
+
+/* Images inside the Critical Discussions section */
+.discussion-img {
+  display: block;
+  width: 50%;            /* matches the width of .section-body text */
+  height: auto;
+  margin: 2rem auto 0;
+  border-radius: 10px;
+}
+
+/* Small credit line under a Critical Discussions image */
+.image-credit {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0.5rem auto 0;
+}
+
+@media (max-width: 700px) {
+  .discussion-img {
+    width: 90%;
+  }
+}
